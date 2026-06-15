@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lazisnur - Aksi Nyata untuk Kebaikan</title>
+    <!-- Menggunakan Tailwind CSS via CDN untuk styling cepat -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom progress bar color */
+        progress::-webkit-progress-value { background-color: #f97316; }
+        progress::-moz-progress-bar { background-color: #f97316; }
+    </style>
+</head>
+<body class="font-sans text-gray-800 antialiased bg-white pt-20">
+
+    <!-- 1. HEADER & NAVIGASI -->
+    <header class="bg-white shadow-sm fixed top-0 w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="font-bold text-2xl text-orange-600">Lazisnur<span class="text-gray-800">.id</span></span>
+                </div>
+                <!-- Menu -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#" class="text-gray-900 font-medium hover:text-orange-500">Beranda</a>
+                    <a href="#" class="text-gray-500 hover:text-orange-500">Tentang Kami</a>
+                    <a href="#" class="text-gray-500 hover:text-orange-500">Program</a>
+                    <a href="#" class="text-gray-500 hover:text-orange-500">Berita</a>
+                </nav>
+                <!-- CTA Button -->
+                <div>
+                    <a href="#donasi" class="bg-orange-500 text-white px-6 py-2 rounded-md font-semibold hover:bg-orange-600 transition duration-300">Donasi Sekarang</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. HERO BANNER -->
+    <section class="relative bg-gray-800 h-[600px] flex items-center bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+        <div class="absolute inset-0 bg-black opacity-60"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 z-10">
+            <div class="max-w-2xl text-white">
+                <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-4">Bersama Wujudkan Kemandirian Umat</h1>
+                <p class="text-lg md:text-xl mb-8 text-gray-200">Salurkan zakat, infak, dan sedekah Anda melalui program pemberdayaan yang tepat sasaran dan transparan.</p>
+                <div class="flex space-x-4">
+                    <a href="#kampanye" class="bg-orange-500 text-white px-8 py-3 rounded-md font-bold hover:bg-orange-600 transition">Jelajahi Program</a>
+                    <a href="#" class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-md font-bold hover:bg-white hover:text-gray-900 transition">Pelajari Lebih Lanjut</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. PILAR PROGRAM -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="bg-white p-8 rounded-lg shadow-sm border border-gray-100">
+                    <div class="text-orange-500 text-4xl mb-4">🤲</div>
+                    <h3 class="text-xl font-bold mb-2">Zakat & Kemanusiaan</h3>
+                    <p class="text-gray-600">Bantuan darurat, sembako, dan penyaluran zakat fitrah/maal untuk asnaf yang membutuhkan.</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-sm border border-gray-100">
+                    <div class="text-teal-500 text-4xl mb-4">📈</div>
+                    <h3 class="text-xl font-bold mb-2">Pemberdayaan Ekonomi</h3>
+                    <p class="text-gray-600">Bantuan modal usaha dan pendampingan UMKM untuk menciptakan kemandirian finansial.</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-sm border border-gray-100">
+                    <div class="text-purple-500 text-4xl mb-4">🎓</div>
+                    <h3 class="text-xl font-bold mb-2">Pendidikan & Dakwah</h3>
+                    <p class="text-gray-600">Beasiswa pendidikan anak yatim dhuafa dan dukungan untuk fasilitas dakwah.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. KAMPANYE UNGGULAN (POPULAR CAUSES) -->
+    <section id="kampanye" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900">Program Kebaikan Pilihan</h2>
+                <p class="text-gray-600 mt-2">Pilih program yang ingin Anda dukung hari ini.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+                    <img src="https://images.unsplash.com/photo-1593113565245-5dd84000300a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Program 1" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-orange-500 uppercase tracking-wider">Ekonomi</span>
+                        <h3 class="text-xl font-bold mt-2 mb-3">Bantuan Modal UMKM Ibu Tangguh</h3>
+                        <!-- Progress Bar -->
+                        <progress value="65" max="100" class="w-full h-2 rounded-full overflow-hidden bg-gray-200 text-orange-500"></progress>
+                        <div class="flex justify-between text-sm mt-2 font-medium text-gray-600">
+                            <span>Terkumpul: <span class="text-gray-900">Rp 32.500.000</span></span>
+                            <span>Target: Rp 50 Juta</span>
+                        </div>
+                        <button class="mt-6 w-full bg-teal-600 text-white py-2 rounded font-semibold hover:bg-teal-700 transition">Donasi Sekarang</button>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+                    <img src="https://images.unsplash.com/photo-1511629091441-ee46146481b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Program 2" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-purple-500 uppercase tracking-wider">Pendidikan</span>
+                        <h3 class="text-xl font-bold mt-2 mb-3">Beasiswa Anak Yatim Berprestasi</h3>
+                        <progress value="40" max="100" class="w-full h-2 rounded-full overflow-hidden bg-gray-200"></progress>
+                        <div class="flex justify-between text-sm mt-2 font-medium text-gray-600">
+                            <span>Terkumpul: <span class="text-gray-900">Rp 40.000.000</span></span>
+                            <span>Target: Rp 100 Juta</span>
+                        </div>
+                        <button class="mt-6 w-full bg-teal-600 text-white py-2 rounded font-semibold hover:bg-teal-700 transition">Donasi Sekarang</button>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+                    <img src="https://images.unsplash.com/photo-1542810634-71277d95dc82?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Program 3" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-teal-500 uppercase tracking-wider">Kemanusiaan</span>
+                        <h3 class="text-xl font-bold mt-2 mb-3">Pembangunan Sumur Air Bersih</h3>
+                        <progress value="85" max="100" class="w-full h-2 rounded-full overflow-hidden bg-gray-200"></progress>
+                        <div class="flex justify-between text-sm mt-2 font-medium text-gray-600">
+                            <span>Terkumpul: <span class="text-gray-900">Rp 17.000.000</span></span>
+                            <span>Target: Rp 20 Juta</span>
+                        </div>
+                        <button class="mt-6 w-full bg-teal-600 text-white py-2 rounded font-semibold hover:bg-teal-700 transition">Donasi Sekarang</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. FORM DONASI CEPAT -->
+    <section id="donasi" class="bg-purple-700 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="text-white">
+                <h2 class="text-3xl font-bold mb-4">Mulai Langkah Kebaikan Anda Hari Ini</h2>
+                <p class="text-purple-100 mb-6">Proses donasi yang cepat, aman, dan transparan. Pilih nominal dan program yang ingin Anda dukung.</p>
+                <ul class="space-y-3">
+                    <li class="flex items-center">✓ Laporan penyaluran transparan</li>
+                    <li class="flex items-center">✓ 100% tepat sasaran</li>
+                    <li class="flex items-center">✓ Pembayaran aman (Payment Gateway)</li>
+                </ul>
+            </div>
+            <div class="bg-white p-8 rounded-lg shadow-lg">
+                <h3 class="text-2xl font-bold text-gray-900 mb-6">Donasi Cepat</h3>
+                <form>
+                    <div class="mb-4">
+                        <label class="block text-gray-700 text-sm font-bold mb-2">Pilih Program</label>
+                        <select class="w-full border border-gray-300 p-3 rounded focus:outline-none focus:border-purple-500">
+                            <option>Zakat Maal</option>
+                            <option>Infak Umum</option>
+                            <option>Beasiswa Yatim</option>
+                            <option>Pemberdayaan UMKM</option>
+                        </select>
+                    </div>
+                    <div class="mb-6">
+                        <label class="block text-gray-700 text-sm font-bold mb-2">Nominal Donasi (Rp)</label>
+                        <div class="grid grid-cols-3 gap-3 mb-3">
+                            <button type="button" class="border border-purple-500 text-purple-700 py-2 rounded hover:bg-purple-50">50.000</button>
+                            <button type="button" class="bg-purple-600 text-white py-2 rounded">100.000</button>
+                            <button type="button" class="border border-purple-500 text-purple-700 py-2 rounded hover:bg-purple-50">500.000</button>
+                        </div>
+                        <input type="number" placeholder="Nominal Lainnya" class="w-full border border-gray-300 p-3 rounded focus:outline-none focus:border-purple-500">
+                    </div>
+                    <button type="submit" class="w-full bg-orange-500 text-white font-bold py-3 rounded hover:bg-orange-600 transition">Lanjutkan Pembayaran</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. STATISTIK (IMPACT) -->
+    <section class="py-16 bg-gray-900 text-white text-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-2xl font-bold mb-10">Dampak Kebaikan Bersama Lazisnur</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="text-4xl font-bold text-orange-500 mb-2">15.000+</div>
+                    <div class="text-gray-400">Penerima Manfaat</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-teal-400 mb-2">50+</div>
+                    <div class="text-gray-400">Desa Berdaya</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-purple-400 mb-2">1.200</div>
+                    <div class="text-gray-400">Relawan Aktif</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-yellow-400 mb-2">5 Miliar</div>
+                    <div class="text-gray-400">Dana Tersalurkan</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. FOOTER -->
+    <footer class="bg-gray-800 text-gray-300 py-12 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="col-span-1 md:col-span-2">
+                <span class="font-bold text-2xl text-white block mb-4">Lazisnur<span class="text-orange-500">.id</span></span>
+                <p class="mb-4 pr-8">Lembaga Amil Zakat yang berdedikasi untuk menghimpun dan menyalurkan dana ZISWAF secara profesional, transparan, dan berdampak nyata bagi kemandirian umat.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Tautan Cepat</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:text-white">Tentang Kami</a></li>
+                    <li><a href="#" class="hover:text-white">Program Kami</a></li>
+                    <li><a href="#" class="hover:text-white">Transparansi Laporan</a></li>
+                    <li><a href="#" class="hover:text-white">Kontak</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Hubungi Kami</h4>
+                <ul class="space-y-2">
+                    <li>📍 Jl. Contoh Alamat No. 123, Kota</li>
+                    <li>📞 +62 812-3456-7890</li>
+                    <li>✉️ info@lazisnur.id</li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-8 border-t border-gray-700 text-center">
+            <p>&copy; 2026 Lazisnur.id. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
